@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.10.0
+
+### Features
+
+- Added Dark Theme support
+
 ## v1.9.1
 
 ### Features
