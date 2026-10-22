@@ -33,10 +33,11 @@ It combines essential PE inspection features with compiler identification, embed
 
 ---
 
-## ✨ What's New (v1.9.1)
+## ✨ What's New (v1.10.0)
 
-- Enhanced LNK target path analysis
-  - Added support for LinkInfo, EnvironmentVariableDataBlock, and RelativePath
+- Added Dark Theme support
+  - Settings → Theme → Dark
+  
 ---
 
 ## Features
