@@ -1,10 +1,36 @@
 # Changelog
 
+## v1.11.0
+
+### Features
+
+- Document structure analysis (RTF)
+  - RTF metadata analysis
+  - RTF source viewer
+  - Embedded object analysis
+  - OLE1 / Package object analysis
+  - Embedded CFB / OLE stream structure analysis
+  - Obfuscated object data decoding
+  - Embedded file / payload extraction
+  - VBA macro identification and extraction
+  - External reference analysis
+  - DDE field identification
+  - ActiveX object analysis
+  - Suspicious content identification
+  - RTF exploit detection
+    - CVE-2017-0199
+    - CVE-2017-8570
+    - CVE-2017-8759
+    - CVE-2017-11882 / CVE-2018-0798 / CVE-2018-0802
+    - CVE-2026-21509
+    - Known vulnerable ActiveX / COM classes (oletools CLSID list)
+
 ## v1.10.0
 
 ### Features
 
 - Added Dark Theme support
+  - Settings → Theme → Dark
 
 ## v1.9.1
 
