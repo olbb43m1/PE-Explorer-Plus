@@ -33,10 +33,28 @@ It combines essential PE inspection features with compiler identification, embed
 
 ---
 
-## ✨ What's New (v1.10.0)
+## ✨ What's New (v1.11.0)
 
-- Added Dark Theme support
-  - Settings → Theme → Dark
+- Document structure analysis (RTF) · [Tutorial](tutorials/rtf-analysis/)
+  - RTF metadata analysis
+  - RTF source viewer
+  - Embedded object analysis
+  - OLE1 / Package object analysis
+  - Embedded CFB / OLE stream structure analysis
+  - Obfuscated object data decoding
+  - Embedded file / payload extraction
+  - VBA macro identification and extraction
+  - External reference analysis
+  - DDE field identification
+  - ActiveX object analysis
+  - Suspicious content identification
+  - RTF exploit detection
+    - CVE-2017-0199
+    - CVE-2017-8570
+    - CVE-2017-8759
+    - CVE-2017-11882 / CVE-2018-0798 / CVE-2018-0802
+    - CVE-2026-21509
+    - Known vulnerable ActiveX / COM classes (oletools CLSID list)
   
 ---
 
@@ -52,7 +70,7 @@ It combines essential PE inspection features with compiler identification, embed
 * .NET metadata viewer
 * Go metadata viewer
 * **[Bonus]** ELF structure analysis (ELF32 / ELF64)
-* **[Bonus]** Document structure analysis (HWP / DOC / HWPX / DOCX)
+* **[Bonus]** Document structure analysis (HWP / DOC / HWPX / DOCX / RTF)
 * **[Bonus]** LNK structure analysis
 ---
 
@@ -121,7 +139,7 @@ Analyze ELF metadata, symbols, imports/exports, relocations, and embedded files.
 ![ELF Viewer](docs/images/elf.png)
 
 
-### [Bonus] Document Structure Analysis ([HWP](tutorials/hwp-analysis/) / [DOC](tutorials/doc-analysis/) / [HWPX](tutorials/hwpx-analysis/) / [DOCX](tutorials/docx-analysis/))
+### [Bonus] Document Structure Analysis ([HWP](tutorials/hwp-analysis/) / [DOC](tutorials/doc-analysis/) / [HWPX](tutorials/hwpx-analysis/) / [DOCX](tutorials/docx-analysis/) / [RTF](tutorials/rtf-analysis/))
 
 Analyze HWP document structures, metadata, embedded files, OLE objects, macros/scripts, and suspicious content. Automatic stream decompression and Distribution Document decryption are supported, along with password recovery and decryption for encrypted documents.
 
