@@ -66,6 +66,6 @@ Their use within PE Explorer+ is for identification, compatibility, interoperabi
 
 PE Explorer+ is an independent software project.
 
-It is not affiliated with, endorsed by, or sponsored by the authors or maintainers of Detect It Easy, UPX, Microsoft, or any other third-party project referenced by this software.
+It is not affiliated with, endorsed by, or sponsored by the authors or maintainers of Detect It Easy, UPX, Capstone, Microsoft, or any other third-party project referenced by this software.
 
 Please refer to the respective third-party projects for their complete license texts and additional information.
