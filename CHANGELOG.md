@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.12.0
+
+### Features
+
+- x86 / x64 disassembly (powered by Capstone)
+  - Disassembly from the Hex View
+  - Disassembly from embedded data hex views (CFB / OLE streams, RTF payloads, ZIP entries, ...)
+  - Selection- or cursor-based disassembly range
+  - x86 (32-bit) / x64 (64-bit) mode switching
+  - Instruction highlighting by type (call / jump / return / system / stack)
+  - File offset and relative address display
+  - Branch target navigation
+    - Double-click or Enter to follow a call / jump
+    - Esc to return to the previous branch
+  - Immediate value to string conversion
+    - ASCII ('kernel32')
+    - UTF-16LE (L"kernel32")
+  - Copy disassembly results
+
 ## v1.11.0
 
 ### Features

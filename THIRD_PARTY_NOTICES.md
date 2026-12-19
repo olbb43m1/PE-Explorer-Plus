@@ -36,6 +36,24 @@ Copyright (c) Markus F.X.J. Oberhumer, Laszlo Molnar, and John F. Reiser.
 
 ---
 
+## Capstone
+
+**Project:** Capstone – The Ultimate Disassembly Framework
+
+**Website:** https://www.capstone-engine.org/
+
+**License:** BSD 3-Clause License
+
+PE Explorer+ integrates the Capstone disassembly engine to provide x86 and x64 disassembly capabilities for raw binary data, including embedded shellcode.
+
+Capstone is distributed under the BSD 3-Clause License.
+
+Copyright (c) 2013, COSEINC.
+
+All rights reserved.
+
+---
+
 ## Trademarks
 
 All product names, trademarks, registered trademarks, and company names mentioned by PE Explorer+ remain the property of their respective owners.
