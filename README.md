@@ -33,35 +33,30 @@ It combines essential PE inspection features with compiler identification, embed
 
 ---
 
-## ✨ What's New (v1.11.0)
+## ✨ What's New (v1.12.0)
 
-- Document structure analysis (RTF) · [Tutorial](tutorials/rtf-analysis/)
-  - RTF metadata analysis
-  - RTF source viewer
-  - Embedded object analysis
-  - OLE1 / Package object analysis
-  - Embedded CFB / OLE stream structure analysis
-  - Obfuscated object data decoding
-  - Embedded file / payload extraction
-  - VBA macro identification and extraction
-  - External reference analysis
-  - DDE field identification
-  - ActiveX object analysis
-  - Suspicious content identification
-  - RTF exploit detection
-    - CVE-2017-0199
-    - CVE-2017-8570
-    - CVE-2017-8759
-    - CVE-2017-11882 / CVE-2018-0798 / CVE-2018-0802
-    - CVE-2026-21509
-    - Known vulnerable ActiveX / COM classes (oletools CLSID list)
+- x86 / x64 disassembly *(powered by Capstone)* · [Tutorial](tutorials/disassembly/)
+  - Disassembly from the Hex View
+  - Disassembly from embedded data hex views (CFB / OLE streams, RTF payloads, ZIP entries, ...)
+  - Selection- or cursor-based disassembly range
+  - x86 (32-bit) / x64 (64-bit) mode switching
+  - Instruction highlighting by type (call / jump / return / system / stack)
+  - File offset and relative address display
+  - Branch target navigation
+    - Double-click or Enter to follow a call / jump
+    - Esc to return to the previous branch
+  - Immediate value to string conversion
+    - ASCII ('kernel32')
+    - UTF-16LE (L"kernel32")
+  - Copy disassembly results
   
 ---
 
 ## Features
 
 * PE structure analysis (PE32 / PE32+)
-* Compiler and packer identification (powered by Detect It Easy)
+* Compiler and packer identification *(powered by Detect It Easy)*
+* Disassembly from hex views *(powered by Capstone)*
 * Embedded PE detection and dumping
 * Digital signature verification
 * UPX unpacking
@@ -82,6 +77,11 @@ Parse Rich Header structures and display raw and decoded hex data.
 
 ![Rich Header Analysis](docs/images/rich-header.png)
 
+### Disassembly from Hex Views · [Tutorial](tutorials/disassembly/)
+
+Disassemble selected bytes from any hex view into x86 / x64 instructions, powered by Capstone.
+
+![Disassembly from Hex Views](docs/images/disassembly.png)
 
 ### Embedded PE Detection & Dumping
 
@@ -194,6 +194,7 @@ The release package contains:
 * LICENSE.txt
 * THIRD_PARTY_NOTICES.md
 * CHANGELOG.md
+* Tools/ – *Bundled third-party binaries and their respective license files.*
 
 ---
 
@@ -203,6 +204,7 @@ PE Explorer+ includes or integrates the following third-party software:
 
 * Detect It Easy (MIT License)
 * UPX (GPL v2 with the UPX Special Exception)
+* Capstone (BSD 3-Clause License)
 
 For more information, see **THIRD_PARTY_NOTICES.md**.
 
