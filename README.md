@@ -25,11 +25,11 @@ PE Explorer+ helps you quickly inspect, understand, and analyze Portable Executa
 
 ## Why PE Explorer+?
 
-PE Explorer+ is designed to simplify PE analysis without sacrificing the information security researchers need.
+PE Explorer+ is built for one job: understanding a suspicious file quickly, without running it and without juggling a dozen tools.
 
-Instead of relying on multiple utilities, PE Explorer+ brings common PE analysis workflows into a single application.
+What started as a PE analyzer now covers the files attackers actually send: executables, documents, and shortcut files, all in a single, responsive interface.
 
-It combines essential PE inspection features with compiler identification, embedded executable detection, digital signature verification, .NET metadata inspection, Go metadata and function tree analysis, UPX unpacking, and an advanced strings viewer in a clean and responsive interface.
+Open a file and PE Explorer+ takes it apart: its structure, its hidden payloads, its obfuscated code, and the exploits it tries to trigger. Anything embedded opens in a new tab for the same deep analysis.  
 
 ---
 
