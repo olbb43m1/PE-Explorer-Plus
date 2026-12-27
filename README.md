@@ -64,9 +64,9 @@ Open a file and PE Explorer+ takes it apart: its structure, its hidden payloads,
 * Resource viewer
 * .NET metadata viewer
 * Go metadata viewer
-* **[Bonus]** ELF structure analysis (ELF32 / ELF64)
-* **[Bonus]** Document structure analysis (HWP / DOC / HWPX / DOCX / RTF)
-* **[Bonus]** LNK structure analysis
+* **[Bonus]** ELF static analysis (ELF32 / ELF64)
+* **[Bonus]** Document static analysis (HWP / DOC / HWPX / DOCX / RTF)
+* **[Bonus]** LNK static analysis
 ---
 
 ## Screenshots
@@ -132,20 +132,20 @@ Even for unsupported files, Hex View and Strings Viewer remain available for qui
 ![Generic File Viewer](docs/images/generic-file.png)
 
 
-### [Bonus] ELF Structure Analysis
+### [Bonus] ELF Static Analysis
 
 Analyze ELF metadata, symbols, imports/exports, relocations, and embedded files. Go binary analysis and UPX unpacking are also supported.
 
 ![ELF Viewer](docs/images/elf.png)
 
 
-### [Bonus] Document Structure Analysis ([HWP](tutorials/hwp-analysis/) / [DOC](tutorials/doc-analysis/) / [HWPX](tutorials/hwpx-analysis/) / [DOCX](tutorials/docx-analysis/) / [RTF](tutorials/rtf-analysis/))
+### [Bonus] Document Static Analysis ([HWP](tutorials/hwp-analysis/) / [DOC](tutorials/doc-analysis/) / [HWPX](tutorials/hwpx-analysis/) / [DOCX](tutorials/docx-analysis/) / [RTF](tutorials/rtf-analysis/))
 
 Analyze HWP document structures, metadata, embedded files, OLE objects, macros/scripts, and suspicious content. Automatic stream decompression and Distribution Document decryption are supported, along with password recovery and decryption for encrypted documents.
 
 ![HWP Structure Analysis](docs/images/hwp-analysis.png)
 
-### [Bonus] LNK Structure Analysis · [Tutorial](tutorials/lnk-analysis/)
+### [Bonus] LNK Static Analysis · [Tutorial](tutorials/lnk-analysis/)
 
 Analyze Windows Shortcut (LNK) structures, targets, arguments, Shell Items, ExtraData, overlays, and suspicious content. Known LNK exploit detection is also supported.
 
